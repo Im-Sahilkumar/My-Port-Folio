@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sahil Kumar - Full Stack Developer | BCA Student Patna</title>
+    <meta name="description" content="BCA Final Year Student & Full Stack Developer from Patna, Bihar.">
+    
+    <!-- AOS Library for Scroll Animations -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+        <!-- Particle Background -->
+    <div id="particles-container"></div>
+
+    <!-- Navigation Bar -->
+    <nav id="navbar" class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-text">Sahil Kumar</span>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#hero" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#timeline" class="nav-link">Journey</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-controls">
+                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="patna-skyline"></div>
+        <div class="hero-content">
+            <div class="hero-text">
+            <h1 class="hero-title">
+                    <span class="typing-text" id="typing-text"></span>
+                    <span class="cursor">|</span>
+                </h1>
+                <p class="hero-subtitle" data-aos="fade-up" data-aos-delay="2000">
+                    BCA Final Year Student | Patna, Bihar
+                </p>
+                <p class="hero-description" data-aos="fade-up" data-aos-delay="2300">
+                    Transforming ideas into elegant code 
+                </p>
+                <div class="hero-buttons" data-aos="fade-up" data-aos-delay="2600">
+                    <a href="#projects" class="btn btn-primary">
+                        <i class="fas fa-code"></i> View Projects
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">
+                        <i class="fas fa-envelope"></i> Get in Touch
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">
+                <span class="title-number">01.</span> About Me
+            </h2>
+            
+            <div class="about-content">
+                <!-- Bio Flip Card -->
+                <div class="flip-card" data-aos="flip-left" data-aos-duration="1000">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <div class="profile-image">
+                                <img src="Me.jpg" alt="Profile">
+                                <div class="profile-ring"></div>
+                            </div>
+                            <h3>Full Stack Developer</h3>
+                            <p>Click to know more</p>
+                        </div>
+                        <div class="flip-card-back">
+                            <h3>My Story</h3>
+                            <p>
+                                I'm Sahil Kumar, a passionate Full Stack Developer and final year BCA student from Patna, Bihar. 
+                                I love turning ideas into reality using code. With a strong foundation in web technologies like HTML, CSS, JavaScript, 
+                                and experience in VB.NET and MySQL, I build responsive and user-friendly web applications.
+                                I'm eager to learn new technologies and take on challenging projects that push my skills further.
+                                When I'm not coding, I enjoy exploring the vibrant culture of Patna and indulging in photography.
+                                Let's connect and create something amazing together!       
+                                
+                            </p>
+                            <div class="social-links">
+                                <a href="https://github.com/Sahilkumar70" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                                <a href="https://www.linkedin.com/in/sahil-kumar-4641372b2?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                                <a href="https://x.com/ImSahilKumar_" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Skills Section -->
+                <div class="skills-container">
+                    <h3 data-aos="fade-up">Technical Skills</h3>
+                    
+                    <div class="skill-item" data-aos="fade-right" data-aos-delay="100">
+                        <div class="skill-header">
+                            <span class="skill-name">
+                                <i class="fab fa-html5"></i> HTML5
+                            </span>
+                            <span class="skill-percentage">99%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-progress="99"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-item" data-aos="fade-right" data-aos-delay="200">
+                        <div class="skill-header">
+                            <span class="skill-name">
+                                <i class="fab fa-css3-alt"></i> CSS3
+                            </span>
+                            <span class="skill-percentage">90%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-progress="90"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-item" data-aos="fade-right" data-aos-delay="300">
+                        <div class="skill-header">
+                            <span class="skill-name">
+                                <i class="fab fa-js"></i> JavaScript
+                            </span>
+                            <span class="skill-percentage">85%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-progress="85"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-item" data-aos="fade-right" data-aos-delay="400">
+                        <div class="skill-header">
+                            <span class="skill-name">
+                                <i class="fas fa-code"></i> VB.NET
+                            </span>
+                            <span class="skill-percentage">70%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-progress="70"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-item" data-aos="fade-right" data-aos-delay="500">
+                        <div class="skill-header">
+                            <span class="skill-name">
+                                <i class="fas fa-database"></i> MySQL
+                            </span>
+                            <span class="skill-percentage">85%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-progress="85"></div>
+                        </div>
+
+                        <div class="skill-item" data-aos="fade-right" data-aos-delay="500">
+                        <div class="skill-header">
+                            <span class="skill-name">
+                                <i class="fas fa-database"></i> C
+                            </span>
+                            <span class="skill-percentage">90%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-progress="90"></div>
+                        </div>
+
+                         <div class="skill-item" data-aos="fade-right" data-aos-delay="500">
+                        <div class="skill-header">
+                            <span class="skill-name">
+                                <i class="fas fa-database"></i> C++
+                            </span>
+                            <span class="skill-percentage">85%  </span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-progress="85"></div>
+                        </div>
+
+                         <div class="skill-item" data-aos="fade-right" data-aos-delay="500">
+                        <div class="skill-header">
+                            <span class="skill-name">
+                                <i class="fas fa-database"></i> DSA
+                            </span>
+                            <span class="skill-percentage">70%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-progress="70"></div>
+                        </div>
+
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects section">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">
+                <span class="title-number">02.</span> Featured Projects
+            </h2>
+
+                <!-- Project 2: Heart of Bihar -->
+                <div class="project-card" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="project-image-container">
+                        <div class="project-carousel">
+                            <img src="hb.jpg" alt="Heart Of Bihar Homepage" class="carousel-image active">
+                            <img src="hb2.jpg" alt="Product Catalog" class="carousel-image">
+                            <img src="hb3.jpg" alt="Shopping Cart" class="carousel-image">
+                        </div>
+                        <div class="carousel-controls">
+                            <button class="carousel-btn prev-btn" data-carousel="1">
+                                <i class="fas fa-chevron-left"></i>
+                            </button>
+                            <button class="carousel-btn next-btn" data-carousel="1">
+                                <i class="fas fa-chevron-right"></i>
+                            </button>
+                        </div>
+                        <div class="carousel-indicators" data-carousel-id="1">
+                            <span class="indicator active" data-slide="0"></span>
+                            <span class="indicator" data-slide="1"></span>
+                            <span class="indicator" data-slide="2"></span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Heart Of Bihar</h3>
+                        <p class="project-description">
+                            Heart of Bihar is a responsive web project that highlights Patna and Bihar’s
+                            famous places, culture and festivals using animated cards built with HTML,
+                            CSS and JavaScript.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">HTML5</span>
+                            <span class="tech-tag">CSS Grid</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">LocalStorage</span>
+                        </div>
+                        <div class="project-buttons">
+                            <a href="https://heart-of-bihar.netlify.app/" class="btn btn-primary btn-sm">
+                                <i class="fas fa-eye"></i> View Demo
+                            </a>
+                            <a href="https://github.com/Sahilkumar70/Heart-of-Bihar/tree/main/updated" class="btn btn-secondary btn-sm">
+                                <i class="fab fa-github"></i> Source Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3: Portfolio Website -->
+                <div class="project-card" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="project-image-container">
+                        <div class="project-carousel">
+                            <img src="sp.jpg" alt="Portfolio Hero" class="carousel-image active">
+                            <img src="sp2.jpg" alt="Projects Section" class="carousel-image">
+                            <img src="sp3.jpg" alt="Contact Form" class="carousel-image">
+                        </div>
+                        <div class="carousel-controls">
+                            <button class="carousel-btn prev-btn" data-carousel="2">
+                                <i class="fas fa-chevron-left"></i>
+                            </button>
+                            <button class="carousel-btn next-btn" data-carousel="2">
+                                <i class="fas fa-chevron-right"></i>
+                            </button>
+                        </div>
+                        <div class="carousel-indicators" data-carousel-id="2">
+                            <span class="indicator active" data-slide="0"></span>
+                            <span class="indicator" data-slide="1"></span>
+                            <span class="indicator" data-slide="2"></span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Our Solar Universe</h3>
+                        <p class="project-description">
+                           Solar Universe is an animated solar system built with pure HTML, CSS and JavaScript. 
+                           It shows the sun and planets rotating in orbit with smooth animations, 
+                           dark space background and glowing effects,
+                            making learning about the universe look modern and interactive.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">HTML5</span>
+                            <span class="tech-tag">CSS3 Animations</span>
+                            <span class="tech-tag">JavaScript</span>
+                        </div>
+                        <div class="project-buttons">
+                            <a href="https://heart-of-bihar.netlify.app/" class="btn btn-primary btn-sm">
+                                <i class="fas fa-eye"></i> View Demo
+                            </a>
+                            <a href="https://github.com/Sahilkumar70/Our-Solar-System" class="btn btn-secondary btn-sm">
+                                <i class="fab fa-github"></i> Source Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="timeline" class="timeline section">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">
+                <span class="title-number">03.</span> My Journey
+            </h2>
+
+            <div class="timeline-container">
+                <div class="timeline-line"></div>
+
+                <!-- Timeline Item 1 -->
+                <div class="timeline-item" data-aos="fade-right">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <div class="timeline-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <span class="timeline-date">2023</span>
+                        <h3>Started BCA Journey</h3>
+                        <p>
+                            Enrolled in Bachelor of Computer Applications at Maulana Mazharul Haque Arabic & Persian UniversityPatna  
+                            Began learning programming fundamentals and development.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Timeline Item 2 -->
+                <div class="timeline-item" data-aos="fade-left">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <div class="timeline-icon">
+                            <i class="fas fa-database"></i>
+                        </div>
+                        <span class="timeline-date">2025</span>
+                        <h3>Mastered DSA & Databases</h3>
+                        <p>
+                            Deep dive into Data Structures & Algorithms. Built projects using 
+                            Html css and javascript along with MySQL databases.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Timeline Item 3 -->
+                <div class="timeline-item" data-aos="fade-right">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <div class="timeline-icon">
+                            <i class="fas fa-briefcase"></i>
+                        </div>
+                        <span class="timeline-date">2025</span>
+                        <h3>Data analyst</h3>
+                        <p>
+                            Worked in data analyst to support my studies. Learned client communication, 
+                            problem-solving, and time management skills.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Timeline Item 4 -->
+                <div class="timeline-item" data-aos="fade-left">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <div class="timeline-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <span class="timeline-date">2025</span>
+                        <h3>Web Development Transition</h3>
+                        <p>
+                            Learned modern web technologies - HTML5, CSS3, JavaScript ES6. 
+                            Started building responsive websites and web applications.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Timeline Item 5 -->
+                <div class="timeline-item" data-aos="fade-right">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <div class="timeline-icon">
+                            <i class="fas fa-rocket"></i>
+                        </div>
+                        <span class="timeline-date">2025</span>
+                        <h3>Final Year & Portfolio</h3>
+                        <p>
+                            Building impressive projects for portfolio. Converting VB.NET applications 
+                            to modern web. Ready to launch my career as a Full Stack Developer.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">
+                <span class="title-number">04.</span> Get In Touch
+            </h2>
+
+            <div class="contact-content">
+                <div class="contact-info" data-aos="fade-right">
+                    <h3>Let's Work Together</h3>
+                    <p>
+                        I'm currently looking for opportunities to work on exciting projects. 
+                        Whether you have a question or just want to say hi, feel free to reach out!
+                    </p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Location</h4>
+                                <a href="https://maps.app.goo.gl/1CyMiVafgRz9ACwU6" target="_blank">View on Map</a>
+                                <p>Patna, Bihar, India</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <a href="mailto:sahilrajsahil28@gmail.com">Send Email</a>
+                                <p>sahilrajsahil28@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4>Phone</h4>
+                                <a href="tel:+9198xxxxxxx9">Call Now</a>
+                                <p>+91 98xxxxxxx9</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contact-form" data-aos="fade-left">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Your Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-submit">
+                        <span class="btn-text">Send Message</span>
+                        <span class="btn-loading" style="display: none;">
+                            <i class="fas fa-spinner fa-spin"></i> Sending...
+                        </span>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2025 Sahil Kumar. All Rights Reserved.</p>
+                <p class="footer-tagline"> Patna Developer 2025</p>
+                <div class="footer-social">
+                    <a href="https://github.com/Sahilkumar70" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/sahil-kumar-4641372b2?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://x.com/ImSahilKumar_" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="https://www.instagram.com/im.sahilkumar?igsh=MTdzOXB5YjZ5d25vaQ==" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Action Buttons -->
+    <div class="floating-buttons">
+        <a href="https://t.me/Sahilkumar404" class="fab-button whatsapp" target="_blank" aria-label="WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+        <a href="mailto:sahilrajsahil28@gmail.com" class="fab-button email" aria-label="Email">
+            <i class="fas fa-envelope"></i>
+        </a>
+        <button id="scroll-top" class="fab-button scroll-top" aria-label="Scroll to top">
+            <i class="fas fa-arrow-up"></i>
+        </button>
+    </div>
+
+    <!-- AOS Library -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <script src="Folio.js"></script>
+</body>
+</html>
