@@ -1,37 +1,31 @@
-# 🚀 Sahil Kumar - Full Stack Developer Portfolio
+# Personal Portfolio Website
 
+A responsive personal portfolio website built using HTML5, CSS3, and Vanilla JavaScript to showcase my projects, technical skills, education, and contact details.
 
-A fully animated, responsive single-page portfolio website showcasing web development skills. Built from scratch using **pure HTML5, CSS3 & Vanilla JavaScript** – no frameworks!
+**Live Demo:** [https://my-port-folio-main-indol.vercel.app/](https://my-port-folio-main-indol.vercel.app/)
 
-## ✨ Features
-- **Hero Section**: Typing animation, scroll-triggered reveals, CV download button
-- **About**: BCA student from Patna, Bihar – Full-stack journey (VB.NET, MySQL, JS, C++, DSA)
-- **Skills**: Animated cards (HTML/CSS/JS, VB.NET, MySQL, C++, DSA) with hover glow effects
-- **Projects**: 
-  - Solar Universe (Animated space project) [memory:2]
-  - Heart of Bihar (Cultural showcase with cards) [memory:8]
-- **Contact**: Form + WhatsApp/Email floating buttons
-- **Design**:  cyberpunk theme, glassmorphism, 60fps smooth scroll animations, mobile-first responsive
+## Features
 
-## 🛠 Tech Stack
-| Frontend | Backend | Others |
-|----------|---------|--------|
-| HTML5, CSS3 (Grid/Flex), JS | VB.NET, MySQL | DSA, C++ |
+- **Responsive Design:** Adapts cleanly across desktop, tablet, and mobile screens using custom CSS layouts and media queries.
+- **Interactive UI:** Powered by vanilla JavaScript (`Folio.js`) for smooth navigation, interactive sections, and dynamic behavior.
+- **Project & Media Showcase:** Highlights completed development work along with visual previews and personal profile sections.
+- **Fast & Lightweight:** Built without heavy external frameworks for quick loading and straightforward deployment on Vercel.
 
-## 🚀 Quick Start
-1. Clone/Download repo
-2. Open `index.html` in Chrome (best Web Speech API support)
-3. Scroll & interact – fully client-side, no server needed!
+## Tech Stack
 
-## 📱 Demo
-Live on GitHub Pages: [https://hi-its-me.netlify.app/]  
-Works on all devices – responsive breakpoints included.
+- **HTML5:** Semantic structure and section layout (`index.html`)
+- **CSS3:** Custom styling, responsive grids, and transitions (`style.css`)
+- **JavaScript (ES6):** DOM manipulation and interactive controls (`Folio.js`)
+- **Deployment:** Vercel
 
-## 🎯 Built For
-- GitHub Portfolio
-- Job Interviews (Frontend/Full-Stack roles)
+## Project Structure
 
-**"Code today, innovate tomorrow from Patna!"** – Sahil Kumar
-
----
-⭐ Star if helpful! Fork & contribute. Questions? Open issue.
+```text
+My-Port-Folio-main/
+├── index.html
+├── style.css
+├── Folio.js
+├── Me.jpg
+├── hb.jpg / hb2.jpg / hb3.jpg
+├── sp.jpg / sp2.jpg / sp3.jpg
+└── README.md
